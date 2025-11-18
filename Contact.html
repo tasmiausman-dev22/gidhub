@@ -1,0 +1,465 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta http-equiv="X-UA-Compatible" content="ie=edge">
+<meta name="Description" content="Enter your description here"/>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/twitter-bootstrap/5.1.0/css/bootstrap.min.css">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css">
+<link rel="stylesheet" href="assets/css/style.css">
+<title>EYEONIC-HOME</title>
+<style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+    .navbar{
+      position: fixed;
+      top: 0%;
+      left: 0%;
+      z-index: 1000;
+      width: 100%;
+    }
+
+    body {
+      font-family: Arial, sans-serif;
+    }
+
+    .background1 {
+      height: 50vh;
+      width: 100%;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .background1 img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+
+    /* Centered content on image */
+    .content {
+      position: absolute;
+      top: 50%;
+      left: 50%;
+      transform: translate(-50%, -50%);
+      text-align: center;
+      color: white;
+    }
+
+    .content h1 {
+      font-size: 40px;
+      font-weight: bold;
+      text-transform: uppercase;
+      margin-bottom: 20px;
+      text-shadow: 2px 2px 10px rgba(0, 0, 0, 0.6);
+    }
+
+    .buttons {
+      display: flex;
+      justify-content: center;
+      gap: 20px;
+    }
+
+    .buttons a {
+      text-decoration: none;
+      background-color: rgba(0, 0, 0, 0.6);
+      color: white;
+      padding: 10px 25px;
+      border-radius: 25px;
+      font-size: 16px;
+      transition: background 0.3s ease;
+    }
+
+    .buttons a:hover {
+      background-color: #d6cbb3; 
+      color: #000
+    }
+    
+    .contact {
+  font-family: 'Poppins', sans-serif;
+  width: 100%;
+  margin-top: 100px;
+margin-bottom: 30px;
+}
+
+
+
+/* Left Section (Form) */
+.left {
+  background: #efebd8;
+  
+  color: #fff;
+  padding: 80px 40px;
+  border: 1px solid black; /* gold accent */
+  border-radius: 8px 0 0 8px;
+   transition: .7s ease;
+   margin-bottom: 10px;
+}
+ .left:hover {
+      transform: scale(1.1);
+      filter: brightness(50%);
+      background-color: #efebd8;
+      
+    }
+
+
+.left h3 {
+  margin-bottom: 25px;
+  font-weight: 600;
+  font-size: 28px;
+  color: black;
+}
+
+.left .form-control {
+  background: transparent;
+  border: none;
+  border-bottom: 1px solid #888;
+  border-radius: 0;
+  color: #0f0e0e;
+  margin-bottom: 20px;
+  transition: border-color 0.3s ease;
+}
+
+.left .form-control:focus {
+  border-bottom: 1px solid #161513;
+  box-shadow: none;
+}
+
+
+
+.left .form-control::placeholder {
+  color:black;
+}
+
+.left .btn {
+  background-color: #d4af37;
+  color: #000;
+  font-weight: 600;
+  border-radius: 4px;
+  padding: 10px 25px;
+  transition: 0.3s ease;
+  margin-top: 20px;
+  display: block;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.left .btn:hover {
+  background-color: #0f0f0e;
+  color: rgb(243, 232, 232);
+}
+
+/* Right Section */
+.right {
+  background-color: #79757538;
+  padding: 80px 40px;
+  border-radius: 0 8px 8px 0;
+  padding-top: 170px;
+}
+
+.right h3 {
+  margin-bottom: 20px;
+  font-size: 32px;
+  font-weight: 600;
+  color: #000;
+}
+
+.right p {
+  color: #555;
+  margin-bottom: 25px;
+  line-height: 1.7;
+}
+
+.info {
+  padding-left: 0 !important;
+}
+
+.info li {
+  margin-bottom: 12px;
+  list-style: none;
+  font-size: 16px;
+  color: #333;
+}
+
+.info li i {
+  margin-right: 10px;
+  color: #d4af37;
+  font-size: 18px;
+}
+
+
+    
+
+
+
+      footer {
+      background-color: #EFEBD8;
+      color: #000;
+      padding: 50px 20px;
+    }
+
+    .footer-container {
+      max-width: 1200px;
+      margin: auto;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+    }
+
+    .footer-column {
+      flex: 1 1 250px;
+      margin: 20px;
+    }
+
+    .footer-column h5 {
+      font-size: 18px;
+      text-transform: uppercase;
+      margin-bottom: 20px;
+      font-weight: bold;
+    }
+
+    .footer-column p {
+      font-size: 15px;
+      line-height: 1.7;
+      margin-bottom: 10px;
+    }
+
+    .footer-column a {
+      color: #000;
+      text-decoration: none;
+      font-size: 15px;
+      transition: color 0.3s ease;
+    }
+
+    .footer-column a:hover {
+      color: #555;
+      text-decoration: underline;
+    }
+
+    .social-icons a {
+      color: #000;
+      font-size: 18px;
+      margin-right: 15px;
+      transition: color 0.3s ease, transform 0.2s ease;
+    }
+
+    .social-icons a:hover {
+      color: #444;
+      transform: scale(1.2);
+    }
+
+    hr {
+      border: none;
+      height: 1px;
+      background-color: rgba(0, 0, 0, 0.2);
+      margin: 30px 0;
+    }
+
+    .footer-bottom {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      font-size: 14px;
+      align-items: center;
+    }
+
+    .footer-bottom p {
+      margin: 5px 0;
+    }
+
+    /* "Designed by" ko right side pe dikhane ke liye */
+    .footer-bottom p:last-child {
+      margin-left: auto;
+      text-align: right;
+    
+    }
+
+    @media (max-width: 768px) {
+      .footer-container {
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+      }
+      .footer-column {
+        margin: 15px 0;
+      }
+      .footer-bottom {
+        flex-direction: column;
+        text-align: center;
+      }
+      .footer-bottom p:last-child {
+        margin-left: 0;
+        text-align: center;
+      }
+    }
+  </style>
+</head>
+<body>
+   
+   
+   <nav class="navbar navbar-expand-lg navbar-light " style="background-color: #EFEBD8;">
+        <div class="container">
+           <img src="./assets/images/logo.png" class="navbar-brand" style="width: 80px; height: 70px;">
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+                data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false"
+                aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarSupportedContent">
+                <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+                    <li class="nav-item">
+                        <a class="nav-link" aria-current="page" href="Index.html"><b>HOME</b></a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="About.html"><b>ABOUT</b></a>
+                    </li>
+
+                     <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle" href="#" id="navbarDropdown" role="button"
+                            data-bs-toggle="dropdown" aria-expanded="false">
+                            <b>PRODUCT</b>
+                        </a>
+                        <ul class="dropdown-menu" aria-labelledby="navbarDropdown">
+                            <li><a class="dropdown-item" href="Contactlenses.html">ContactLenses</a></li>
+                            <li><a class="dropdown-item" href="Sunglasses.html">Sunglasses</a></li>
+                            
+                            <li><a class="dropdown-item" href="Frames.html">Frames</a></li>
+                        </ul>
+                    </li>
+
+
+                     <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle" href="#" id="navbarDropdown" role="button"
+                            data-bs-toggle="dropdown" aria-expanded="false">
+                            <b>BRANDS</b>
+                        </a>
+                        <ul class="dropdown-menu" aria-labelledby="navbarDropdown">
+                            <li><a class="dropdown-item" href="Rayban.html">Ray-ban</a></li>
+                            <li><a class="dropdown-item" href="Calvinklein.html">Calvin Klein</a></li>
+                            
+                            <li><a class="dropdown-item" href="Dragon.html">Dragon</a></li>
+                        </ul>
+                    </li>
+                     <li class="nav-item">
+                        <a class="nav-link" href="Compare.html"><b>COMPARE</b></a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link active" href="Contact.html"><b>CONTACT</b></a>
+                    </li>
+                  
+                   
+
+                </ul>
+              
+            </div>
+        </div>
+    </nav>
+    
+<div class="background1">
+    <img src="./assets/images/slider1.jpeg" alt="Background Image">
+    <div class="content">
+      <h1>Contact us</h1>
+      <div class="buttons">
+        <a href="index.html">Home Page</a>
+        <a href="Contact.html">Contact</a>
+      </div>
+    </div>
+  </div>
+
+ <div class="container contact">
+  <div class="row g-0">
+    <!-- Left Section (Form) -->
+    <div class="col-md-6 left">
+      <h3>Get in Touch with Eyeonic</h3>
+      <form>
+        <input type="text" class="form-control" placeholder="Name" required pattern="[A-Za-z]{3,20}">
+        <input type="email" class="form-control" placeholder="Email" required>
+        <input type="text" class="form-control" placeholder="Subject">
+        <textarea rows="5" class="form-control" placeholder="Message" required></textarea>
+        <button class="btn " onclick="tasmia()" type="submit">Send Message</button>
+      </form>
+    </div>
+
+    <!-- Right Section (Info) -->
+    <div class="col-md-6 right">
+      <h3>Contact Us</h3>
+      <p>
+        Contact us to start your journey to clearer vision and confident style. Let's connect. Together, 
+        we'll find the perfect fit for your sight and your style.
+      </p>
+      <ul class="info">
+        <li><i class="fa-solid fa-location-dot"></i>Address: Eyeonic Vision Street, Eye City</li>
+        <li><i class="fa-solid fa-phone"></i>Phone: +92 312-3456789</li>
+        <li><i class="fa-solid fa-paper-plane" ></i>Email: contact@eyeonic.com</li>
+        <li><i class="fa-solid fa-earth-asia"></i>Website: www.eyeonic.com</li>
+      </ul>
+    </div>
+  </div>
+</div>
+
+
+
+
+
+   <!-- ======= Footer Section ======= -->
+  <footer>
+    <div class="footer-container">
+      <div class="footer-column">
+        <h5>Eyesonic</h5>
+        <p>
+          Eyesonic brings you the latest collection of stylish <b>Frames</b>, <b>Contact Lenses</b> and 
+          <b>Sunglasses</b>. Our products blend comfort, fashion, and protection to enhance your vision and style.
+        </p>
+      </div>
+      <div class="footer-column">
+        <h5>Quick Links</h5>
+        <p><a href="Index.html">Home</a></p>
+        <p><a href="About.html">About</a></p>
+        <p><a href="Compare.html">Compare</a></p>
+        <p><a href="Contact.html">Contact</a></p>
+      </div>
+      <div class="footer-column">
+        <h5>Products</h5>
+        <p><a href="Frames.html">Frames</a></p>
+        <p><a href="Sunglasses.html">Sunglasses</a></p>
+        <p><a href="Contactlenses.html">Contact Lenses</a></p>
+      </div>
+
+      <!-- Contact -->
+      <div class="footer-column">
+        <h5>Contact</h5>
+        <p><i class="fas fa-home"></i> Karachi, Pakistan</p>
+        <p><i class="fas fa-envelope"></i> eyesonic@gmail.com</p>
+        <p><i class="fas fa-phone"></i> +92 300 1234567</p>
+        <div class="social-icons">
+          <a href="https://www.facebook.com/"><i class="fab fa-facebook-f"></i></a>
+          <a href="https://www.instagram.com/"><i class="fab fa-instagram"></i></a>
+          <a href="https://x.com/Tasmia331778"><i class="fab fa-twitter"></i></a>
+          <a href="https://www.linkedin.com/feed/"><i class="fab fa-linkedin"></i></a>
+        </div>
+      </div>
+
+    </div>
+
+    <hr>
+
+    <div class="footer-bottom">
+      <p>© 2025 <b>Eyesonic</b>. All Rights Reserved.</p>
+      <p>Designed by <b>Tasmia Usman</b></p>
+    </div>
+  </footer>
+  <!-- ======= End Footer ======= -->
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/popper.js/2.9.2/umd/popper.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/twitter-bootstrap/5.1.0/js/bootstrap.min.js"></script>
+<script>
+  function tasmia(){
+    alert("your message has been successed!")
+  } 
+</script>
+</body>
+</html>

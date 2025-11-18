@@ -1,0 +1,487 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta http-equiv="X-UA-Compatible" content="ie=edge">
+<meta name="Description" content="Enter your description here"/>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/twitter-bootstrap/5.1.0/css/bootstrap.min.css">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css">
+<link rel="stylesheet" href="assets/css/style.css">
+<title>EYEONIC-HOME</title>
+<style>
+
+     * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+    .navbar{
+      position: fixed;
+      top: 0%;
+      left: 0%;
+      z-index: 1000;
+      width: 100%;
+    }
+
+    body {
+      font-family: Arial, sans-serif;
+    }
+
+    .background1 {
+      height: 50vh;
+      width: 100%;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .background1 img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+
+    /* Centered content on image */
+    .content {
+      position: absolute;
+      top: 50%;
+      left: 50%;
+      transform: translate(-50%, -50%);
+      text-align: center;
+      color: white;
+    }
+
+    .content h1 {
+      font-size: 40px;
+      font-weight: bold;
+      text-transform: uppercase;
+      margin-bottom: 20px;
+      text-shadow: 2px 2px 10px rgba(0, 0, 0, 0.6);
+    }
+
+    .buttons {
+      display: flex;
+      justify-content: center;
+      gap: 20px;
+    }
+
+    .buttons a {
+      text-decoration: none;
+      background-color: rgba(0, 0, 0, 0.6);
+      color: white;
+      padding: 10px 25px;
+      border-radius: 25px;
+      font-size: 16px;
+      transition: background 0.3s ease;
+    }
+
+    .buttons a:hover {
+      background-color: #d6cbb3;
+      /* hover color */
+      color: #000
+    }
+
+
+    .myheading {
+      text-align: center;
+      margin: 10px;
+    }
+
+   
+
+    .card {
+      overflow: hidden !important;
+      transition: 1s ease-in-out all;
+    }
+
+    img {
+      transition: .7s ease;
+    }
+
+    .card img:hover {
+      transform: scale(1.1);
+      filter: brightness(90%);
+    }
+     .card-title{
+      padding: 2%;
+    }
+
+    .custom {
+      border: 1px solid rgb(164, 141, 141);
+    }
+
+    .custom:hover {
+      background-color: rgb(164, 141, 141);
+      color: white;
+    }
+      
+    
+
+      footer {
+      background-color: #EFEBD8;
+      color: #000;
+      padding: 50px 20px;
+    }
+
+    .footer-container {
+      max-width: 1200px;
+      margin: auto;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+    }
+
+    .footer-column {
+      flex: 1 1 250px;
+      margin: 20px;
+    }
+
+    .footer-column h5 {
+      font-size: 18px;
+      text-transform: uppercase;
+      margin-bottom: 20px;
+      font-weight: bold;
+    }
+
+    .footer-column p {
+      font-size: 15px;
+      line-height: 1.7;
+      margin-bottom: 10px;
+    }
+
+    .footer-column a {
+      color: #000;
+      text-decoration: none;
+      font-size: 15px;
+      transition: color 0.3s ease;
+    }
+
+    .footer-column a:hover {
+      color: #555;
+      text-decoration: underline;
+    }
+
+    .social-icons a {
+      color: #000;
+      font-size: 18px;
+      margin-right: 15px;
+      transition: color 0.3s ease, transform 0.2s ease;
+    }
+
+    .social-icons a:hover {
+      color: #444;
+      transform: scale(1.2);
+    }
+
+    hr {
+      border: none;
+      height: 1px;
+      background-color: rgba(0, 0, 0, 0.2);
+      margin: 30px 0;
+    }
+
+    .footer-bottom {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      font-size: 14px;
+      align-items: center;
+    }
+
+    .footer-bottom p {
+      margin: 5px 0;
+    }
+
+    /* "Designed by" ko right side pe dikhane ke liye */
+    .footer-bottom p:last-child {
+      margin-left: auto;
+      text-align: right;
+    }
+
+    @media (max-width: 768px) {
+      .footer-container {
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+      }
+      .footer-column {
+        margin: 15px 0;
+      }
+      .footer-bottom {
+        flex-direction: column;
+        text-align: center;
+      }
+      .footer-bottom p:last-child {
+        margin-left: 0;
+        text-align: center;
+      }
+    }
+</style>
+</head>
+<body>
+   
+   
+   
+<nav class="navbar navbar-expand-lg navbar-light " style="background-color: #EFEBD8;">
+        <div class="container">
+            <img src="./assets/images/logo.png" class="navbar-brand" style="width: 80px; height: 70px;">
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+                data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false"
+                aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarSupportedContent">
+                <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+                    <li class="nav-item">
+                        <a class="nav-link" aria-current="page" href="Index.html"><b>HOME</b></a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="About.html"><b>ABOUT</b></a>
+                    </li>
+
+                     <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle" href="#" id="navbarDropdown" role="button"
+                            data-bs-toggle="dropdown" aria-expanded="false">
+                            <b>PRODUCT</b>
+                        </a>
+                        <ul class="dropdown-menu" aria-labelledby="navbarDropdown">
+                            <li><a class="dropdown-item" href="Contactlenses.html">ContactLenses</a></li>
+                            <li><a class="dropdown-item" href="Sunglasses.html">Sunglasses</a></li>
+                            
+                            <li><a class="dropdown-item" href="Frames.html">Frames</a></li>
+                        </ul>
+                    </li>
+
+
+                     <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle" href="#" id="navbarDropdown" role="button"
+                            data-bs-toggle="dropdown" aria-expanded="false">
+                            <b>BRANDS</b>
+                        </a>
+                        <ul class="dropdown-menu" aria-labelledby="navbarDropdown">
+                            <li><a class="dropdown-item" href="Rayban.html">Ray-ban</a></li>
+                            <li><a class="dropdown-item " href="Calvinklein.html">Calvin Klein</a></li>
+                            
+                            <li><a class="dropdown-item" href="Dragon.html">Dragon</a></li>
+                        </ul>
+                    </li>
+                     <li class="nav-item">
+                        <a class="nav-link" href="Compare.html"><b>COMPARE</b></a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="Contact.html"><b>CONTACT</b></a>
+                    </li>
+                  
+                   
+
+                </ul>
+              
+            </div>
+        </div>
+    </nav>
+
+    
+  <div class="background1">
+    <img src="./assets/images/ck4.jpg" alt="Background Image">
+    <div class="content">
+      <h1>CALVIN KLEIN</h1>
+      <div class="buttons">
+        <a href="index.html">Home Page</a>
+        <a href="Calvinklein.html">Calvin klein</a>
+      </div>
+    </div>
+  </div>
+
+         <h1 class="myheading">CALVIN KLEIN</h1>
+
+  <div class="container">
+    <div class="row mt-5">
+      <div class="col-md-12 text-center">
+        
+      </div>
+    </div>
+
+    <div class="row">
+      <div class="col-md-3 ">
+        <div class="card-body ">
+          <div class="card  p-2">
+            <div class="overflow-hidden">
+              <img src="./assets/images/ck7.jpeg" class="img-fluid w-100" alt="">
+            </div>
+            <h4 class="card-title">Golden Tortoise</h4>
+            <p class="card-text text-truncate">CALVIN KLEIN masterfully blends minimalist aesthetics with a provocative, sensual edge, creating a vision of sophisticated urban living. </p>
+            <p class="card-text">RS:2500</p>
+            <button class="btn custom">VIEW DETAILS</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-md-3">
+        <div class="card-body">
+          <div class="card p-2">
+            <div class="overflow-hidden">
+            <img src="./assets/images/ck1.webp" class="img-fluid w-100 h-100 " alt="">
+            </div>
+            <h4 class="card-title">Navigator</h4>
+            <p class="card-text text-truncate">CALVIN KLEIN, synonymous with understated luxury, CALVIN KLEIN champions a clean, androgynous, and effortlessly cool American style.</p>
+            <p class="card-text">RS:7300</p>
+            <button class="btn custom">VIEW DETAILS</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-md-3">
+        <div class="card-body">
+          <div class="card p-2">
+            <div class="overflow-hidden">
+            <img src="./assets/images/ck3.jpeg" class="img-fluid  w-100" alt="">
+            </div>
+            <h4 class="card-title">Aviator Pilot</h4>
+            <p class="card-text text-truncate">CALVIN KLEIN is an ideology of modernism; it's where sleek, minimalist design meets iconic, provocative marketing.</p>
+            <p class="card-text">RS:3999</p>
+            <button class="btn custom">VIEW DETAILS</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-md-3">
+        <div class="card-body">
+          <div class="card p-2">
+            <div class="overflow-hidden">
+            <img src="./assets/images/ck8.jpeg" class="img-fluid w-100" alt="">
+            </div>
+            <h4 class="card-title">Kanastal</h4>
+            <p class="card-text text-truncate">CALVIN KLEIN projects an image of cool, controlled sensuality, built on a foundation of minimalist precision and timeless style.</p>
+            <p class="card-text">RS:7594</p>
+            <button class="btn custom">VIEW DETAILS</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="container">
+    <div class="row mt-5">
+      <div class="col-md-12 text-center">
+        <h1></h1>
+      </div>
+    </div>
+    <div class="row">
+      <div class="col-md-3">
+        <div class="card-body">
+          <div class="card p-2">
+            <div class="overflow-hidden">
+            <img src="./assets/images/ck11.jpg" class="img-fluid w-100" alt="">
+            </div>
+            <h4 class="card-title">Cartier</h4>
+            <p class="card-text text-truncate">CALVIN KLEIN is a sensory experience—the stark simplicity of its design, 
+              the intimate scent of its fragrances, and the bold confidence of its imagery.</p>
+            <p class="card-text">RS:7900</p>
+            <button class="btn custom">VIEW DETAILS</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-md-3">
+        <div class="card-body">
+          <div class="card p-2">
+            <div class="overflow-hidden">
+            <img src="./assets/images/ck12.jpeg" class="img-fluid w-100" alt="">
+            </div>
+            <h4 class="card-title">Retro-Rimless</h4>
+            <p class="card-text text-truncate"> CALVIN KLEIN would be the air in a minimalist gallery—clean, cool, but with a distinct, human warmth that lingers.</p>
+            <p class="card-text">RS:6900</p>
+            <button class="btn custom">VIEW DETAILS</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-md-3">
+        <div class="card-body">
+          <div class="card p-2"><div class="overflow-hidden">
+            <img src="./assets/images/ck9.jpeg" class="img-fluid w-100" alt="">
+            </div>
+            <h4 class="card-title">Rectangular </h4>
+            <p class="card-text text-truncate">CALVIN KLEIN is the dialectic of American style, the thesis of Puritan restraint in a stark white shirt, and the antithesis of hedonistic desire in a provocative image. </p>
+            <p class="card-text">RS:8299</p>
+            <button class="btn custom">VIEW DETAILS</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-md-3">
+        <div class="card-body">
+          <div class="card p-2">
+            <div class="overflow-hidden">
+            <img src="./assets/images/ck13.jpeg" class="img-fluid w-100" alt="">
+            </div>
+            <h4 class="card-title">Gloden Brown </h4>
+            <p class="card-text text-truncate">CALVIN KLEIN is the architecture of modern cool. It builds an identity with clean lines, neutral spaces, and the provocative art that hangs on its walls.</p>
+            <p class="card-text">RS:7998</p>
+            <button class="btn custom">VIEW DETAILS</button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+  </div>
+
+     <!-- ======= Footer Section ======= -->
+  <footer>
+    <div class="footer-container">
+
+      <!-- Company Info -->
+      <div class="footer-column">
+        <h5>Eyesonic</h5>
+        <p>
+          Eyesonic brings you the latest collection of stylish <b>Frames</b>, <b>Contact Lenses</b> and <b>Sunglasses</b>.
+          Our products blend comfort, fashion, and protection to enhance your vision and style.
+        </p>
+      </div>
+
+      <!-- Quick Links -->
+      <div class="footer-column">
+        <h5>Quick Links</h5>
+        <p><a href="Index.html">Home</a></p>
+        <p><a href="About.html">About</a></p>
+        <p><a href="Compare.html">Compare</a></p>
+        <p><a href="Contact.html">Contact</a></p>
+      </div>
+
+      <!-- Products -->
+      <div class="footer-column">
+        <h5>Products</h5>
+        <p><a href="Frames.html">Frames</a></p>
+        <p><a href="Sunglasses.html">Sunglasses</a></p>
+        <p><a href="Contactlenses.html">Contact Lenses</a></p>
+      </div>
+
+      <!-- Contact -->
+      <div class="footer-column">
+        <h5>Contact</h5>
+        <p><i class="fas fa-home"></i> Karachi, Pakistan</p>
+        <p><i class="fas fa-envelope"></i> eyesonic@gmail.com</p>
+        <p><i class="fas fa-phone"></i> +92 300 1234567</p>
+        <div class="social-icons">
+          <a href="https://www.facebook.com/"><i class="fab fa-facebook-f"></i></a>
+          <a href="https://www.instagram.com/"><i class="fab fa-instagram"></i></a>
+          <a href="https://x.com/Tasmia331778"><i class="fab fa-twitter"></i></a>
+          <a href="https://www.linkedin.com/feed/"><i class="fab fa-linkedin"></i></a>
+        </div>
+      </div>
+
+    </div>
+
+    <hr>
+
+    <div class="footer-bottom">
+      <p>© 2025 <b>Eyesonic</b>. All Rights Reserved.</p>
+      <p>Designed by <b>Tasmia Usman</b></p>
+    </div>
+  </footer>
+  <!-- ======= End Footer ======= -->
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/popper.js/2.9.2/umd/popper.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/twitter-bootstrap/5.1.0/js/bootstrap.min.js"></script>
+</body>
+</html>

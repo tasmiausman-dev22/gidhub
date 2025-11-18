@@ -1,0 +1,310 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    <meta name="Description" content="Enter your description here" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/twitter-bootstrap/5.1.0/css/bootstrap.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css">
+    <link rel="stylesheet" href="assets/css/style.css">
+    <title>Title</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        .navbar {
+            position: fixed;
+            top: 0%;
+            left: 0%;
+            z-index: 1000;
+            width: 100%;
+        }
+
+        .card-bg {
+            padding-top: 20px;
+            margin-top: 10px;
+            justify-content: space-between;
+        }
+
+        .card-bg:hover {
+            transform: scale(1.1);
+            filter: brightness(90%);
+        }
+
+
+        .custom {
+            border: 1px solid rgb(164, 141, 141);
+            width: 100%;
+        }
+
+        .custom:hover {
+            background-color: rgb(164, 141, 141);
+            color: white;
+        }
+
+
+        footer {
+            padding-top: 10px;
+            background-color: #EFEBD8;
+            color: #000;
+            padding: 50px 0 20px;
+            width: 100%;
+            margin-top: auto;
+        }
+
+        .footer-container {
+            max-width: 1200px;
+            margin: 0 auto;
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-between;
+            padding: 0 20px;
+        }
+
+        .footer-column {
+            flex: 1 1 250px;
+            margin: 20px;
+        }
+
+        .footer-column h5 {
+            font-size: 18px;
+            text-transform: uppercase;
+            margin-bottom: 20px;
+            font-weight: bold;
+        }
+
+        .footer-column p {
+            font-size: 15px;
+            line-height: 1.7;
+            margin-bottom: 10px;
+        }
+
+        .footer-column a {
+            color: #000;
+            text-decoration: none;
+            font-size: 15px;
+            transition: color 0.3s ease;
+        }
+
+        .footer-column a:hover {
+            color: #555;
+            text-decoration: underline;
+        }
+
+        .social-icons a {
+            color: #000;
+            font-size: 18px;
+            margin-right: 15px;
+            transition: color 0.3s ease, transform 0.2s ease;
+        }
+
+        .social-icons a:hover {
+            color: #444;
+            transform: scale(1.2);
+        }
+
+        hr {
+            border: none;
+            height: 1px;
+            background-color: rgba(0, 0, 0, 0.2);
+            margin: 30px auto;
+            width: 90%;
+            max-width: 1200px;
+        }
+
+        .footer-bottom {
+            max-width: 1200px;
+            margin: 0 auto;
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-between;
+            font-size: 14px;
+            align-items: center;
+            padding: 0 20px;
+        }
+
+        .footer-bottom p {
+            margin: 5px 0;
+        }
+
+        /* "Designed by" ko right side pe dikhane ke liye */
+        .footer-bottom p:last-child {
+            margin-left: auto;
+            text-align: right;
+        }
+
+        @media (max-width: 768px) {
+            .footer-container {
+                flex-direction: column;
+                align-items: center;
+                text-align: center;
+            }
+
+            .footer-column {
+                margin: 15px 0;
+            }
+
+            .footer-bottom {
+                flex-direction: column;
+                text-align: center;
+            }
+
+            .footer-bottom p:last-child {
+                margin-left: 0;
+                text-align: center;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <nav class="navbar navbar-expand-lg navbar-light " style="background-color: #EFEBD8;">
+        <div class="container">
+            <img src="./assets/images/logo.png" class="navbar-brand" style="width: 80px; height: 70px;">
+
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+                data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false"
+                aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarSupportedContent">
+                <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+                    <li class="nav-item">
+                        <a class="nav-link active" aria-current="page" href="Index.html"><b>HOME</b></a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="About.html"><b>ABOUT</b></a>
+                    </li>
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle" href="#" id="navbarDropdown" role="button"
+                            data-bs-toggle="dropdown" aria-expanded="false">
+                            <b>PRODUCT</b>
+                        </a>
+                        <ul class="dropdown-menu" aria-labelledby="navbarDropdown">
+                            <li><a class="dropdown-item" href="Contactlenses.html">ContactLenses</a></li>
+                            <li><a class="dropdown-item" href="Sunglasses.html">Sunglasses</a></li>
+
+                            <li><a class="dropdown-item" href="Frames.html">Frames</a></li>
+                        </ul>
+                    </li>
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle" href="#" id="navbarDropdown" role="button"
+                            data-bs-toggle="dropdown" aria-expanded="false">
+                            <b>BRANDS</b>
+                        </a>
+                        <ul class="dropdown-menu" aria-labelledby="navbarDropdown">
+                            <li><a class="dropdown-item" href="Rayban.html">Ray-ban</a></li>
+                            <li><a class="dropdown-item" href="Calvinklein.html">Calvin Klein</a></li>
+
+                            <li><a class="dropdown-item" href="Dragon.html">Dragon</a></li>
+                        </ul>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="Compare.html"><b>COMPARE</b></a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="Contact.html"><b>CONTACT</b></a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <div class="container mt-5">
+        <div class="row align-items-center p-5 justify-content-between">
+
+
+            <div class="col-md-6 card-bg p-2">
+                <div>
+                    <img src="assets/images/sun36.jpeg" class="img-fluid w-100 h-100 object-fit-cover rounded-3 shadow-sm"
+                        alt="Eyeonic Frames">
+                </div>
+            </div>
+
+
+            <div class="col-md-6 card card-bg p-4">
+                <h3 class="fw-bold">SUN-GLASSES</h3>
+                <p>
+                   Protect your eyes in style with our premium sunglasses. Designed for
+              comfort and UV protection, they add a perfect touch of fashion to any outfit.
+                </p>
+                <p><b>Rs:6999</b></p>
+                <div>
+                    <button class="btn custom">ADD TO CART</button>
+                </div>
+
+            </div>
+        </div>
+    </div>
+
+
+
+        <!-- ======= Footer Section ======= -->
+        <footer>
+
+            <div class="footer-container">
+
+                <!-- Company Info -->
+                <div class="footer-column">
+                    <h5>Eyesonic</h5>
+                    <p>
+                        Eyesonic brings you the latest collection of stylish <b>Frames</b>, <b>Contact Lenses</b> and
+                        <b>Sunglasses</b>.
+                        Our products blend comfort, fashion, and protection to enhance your vision and style.
+                    </p>
+                </div>
+
+                <!-- Quick Links -->
+                <div class="footer-column">
+                    <h5>Quick Links</h5>
+                    <p><a href="Index.html">Home</a></p>
+                    <p><a href="About.html">About</a></p>
+                    <p><a href="Compare.html">Compare</a></p>
+                    <p><a href="Contact.html">Contact</a></p>
+                </div>
+
+                <!-- Products -->
+                <div class="footer-column">
+                    <h5>Products</h5>
+                    <p><a href="Frames.html">Frames</a></p>
+                    <p><a href="Sunglasses.html">Sunglasses</a></p>
+                    <p><a href="Contactlenses.html">Contact Lenses</a></p>
+                </div>
+
+                <!-- Contact -->
+                <div class="footer-column">
+                    <h5>Contact</h5>
+                    <p><i class="fas fa-home"></i> Karachi, Pakistan</p>
+                    <p><i class="fas fa-envelope"></i> eyesonic@gmail.com</p>
+                    <p><i class="fas fa-phone"></i> +92 300 1234567</p>
+                    <div class="social-icons">
+                        <a href="https://www.facebook.com/"><i class="fab fa-facebook-f"></i></a>
+                        <a href="https://www.instagram.com/"><i class="fab fa-instagram"></i></a>
+                        <a href="https://x.com/Tasmia331778"><i class="fab fa-twitter"></i></a>
+                        <a href="https://www.linkedin.com/feed/"><i class="fab fa-linkedin"></i></a>
+                    </div>
+                </div>
+
+            </div>
+
+            <hr>
+
+            <div class="footer-bottom">
+                <p>© 2025 <b>Eyesonic</b>. All Rights Reserved.</p>
+                <p>Designed by <b>Tasmia Usman</b></p>
+            </div>
+        </footer>
+        <!-- ======= End Footer ======= -->
+</body>
+
+</html>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/popper.js/2.9.2/umd/popper.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/twitter-bootstrap/5.1.0/js/bootstrap.min.js"></script>
+</body>
+
+</html>
